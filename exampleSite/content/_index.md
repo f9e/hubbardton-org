@@ -29,6 +29,6 @@ Be sure to arrive early enough for admission, parking and a short walk to the re
 
 ## Meetings
 
-Meetings are held on the first Thursday of the month at the Hubbardton Town Office. 
+Meetings are held on the first Thursday of the month at the Hubbardton Town Office at 6PM. *(No meetings from January through March)*
 
 For more information, [contact]({{< ref "contact.md" >}}) us.
