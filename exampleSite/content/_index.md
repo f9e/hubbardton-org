@@ -24,7 +24,7 @@ The upcoming Battle of Hubbardton Revolutionary War Encampment will be July 10th
 | Kids 6-14 yr |  ~~$1~~  FREE* |
 | Kids under 6 | FREE           |
 
-*courtney of the Hubbardton Historical Society 
+*courtesy of the Hubbardton Historical Society 
 
 Free for Green Mountain Passport holders.
 
